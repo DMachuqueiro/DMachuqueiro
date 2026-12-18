@@ -1,6 +1,6 @@
 # David Machuqueiro
 
-**Machine learning ? NLP ? Data analysis** &nbsp; | &nbsp; Lisbon, Portugal &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/david-machuqueiro-4871b7254/)
+**Machine learning · NLP · Data analysis** &nbsp; | &nbsp; Lisbon, Portugal &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/david-machuqueiro-4871b7254/)
 
 I build automation tools at **PwC** and study **Artificial Intelligence at ISCTE**. My MSc dissertation compares evaluation metrics for topic modelling. A question I keep coming back to in my projects is where a model fails even when its overall score looks good.
 
@@ -21,7 +21,7 @@ I combined E-REDES grid readings with weather forecasts from six locations. Over
 
 [![Observed solar energy and gradient boosting predictions, January to April 2026. Gaps indicate missing dates.](https://raw.githubusercontent.com/DMachuqueiro/solar-grid-forecasting/main/holdout.png)](https://github.com/DMachuqueiro/solar-grid-forecasting)
 
-[Explore the model comparison](https://github.com/DMachuqueiro/solar-grid-forecasting/blob/main/train.py) ? [Inspect the SQL error analysis](https://github.com/DMachuqueiro/solar-grid-forecasting/blob/main/errors.sql)
+[Explore the model comparison](https://github.com/DMachuqueiro/solar-grid-forecasting/blob/main/train.py) · [Inspect the SQL error analysis](https://github.com/DMachuqueiro/solar-grid-forecasting/blob/main/errors.sql)
 
 ## What does 97% accuracy hide?
 
