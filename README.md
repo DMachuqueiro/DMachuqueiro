@@ -36,4 +36,6 @@ Our MSc team compared two part-of-speech taggers on the English Web Treebank. Di
 
 Our [Open Science Datasets](https://github.com/DMachuqueiro/open-science-datasets) team integrated Zenodo, OpenAIRE and re3data. Researchers can check missing values and duplicate rows before exporting data. The [Python test suite](https://github.com/DMachuqueiro/open-science-datasets/tree/main/tests) covers search, profiling and comparison across 181 tests.
 
+In [Vehicle Reviews](https://github.com/DMachuqueiro/vehicle-reviews), our team built a React catalogue and an Express REST API. MongoDB aggregation pipelines calculate ratings and price statistics by brand. A unique index prevents duplicate reviews, and transactions keep deletions consistent across collections. [Run the local demo](https://github.com/DMachuqueiro/vehicle-reviews#run-locally) or [inspect the integration test](https://github.com/DMachuqueiro/vehicle-reviews/blob/main/backend/test.mjs).
+
 Another project is [Image and Audio Noise Lab](https://github.com/DMachuqueiro/Noise_IMG_Audio), a PyQt6 desktop application for exploring how noise affects images and audio.
